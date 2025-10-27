@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>2026 Kickers Dashboard | Quint Johnson #1</title>
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js"></script>
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; margin: 0; background: #f4f6f9; color: #2c3e50; }
+    .container { max-width: 1200px; margin: auto; padding: 20px; }
+    header { text-align: center; padding: 30px; background: linear-gradient(135deg, #1e3c72, #2a5298); color: white white; border-radius: 12px; margin-bottom: 20px; }
+    h1 { margin: 0; font-size: 2.2em; }
+    h2 { color: #1e3c72; border-bottom: 2px solid #3498db; padding-bottom: 8px; }
+    .section { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); margin-bottom: 20px; }
+    #scatter-plot { height: 500px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 0.95em; }
+    th, td { padding: 12px; text-align: center; border-bottom: 1px solid #ddd; }
+    th { background: #3498db; color: white; cursor: pointer; user-select: none; }
+    th:hover { background: #2980b9; }
+    tr:hover { background: #f1f8ff; }
+    .quint { background: #d4edda !important; font-weight: bold; }
+    .stat-card { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; font-size: 1em; }
+    .card-title { grid-column: span 2; font-weight: bold; font-size: 1.3em; color: #1e3c72; }
+    .badge { background: #28a745; color: white; padding: 4px 8px; border-radius: 6px; font-size: 0.8em; }
+    footer { text-align: center; padding: 20px; color: #7f8c8d; font-size: 0.9em; }
+    @media (max-width: 768px) { .stat-card { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Class of 2026 Kickers Dashboard</h1>
+      <p><strong>Quint Johnson (Newnan High, GA) – #1 Nationally</strong></p>
+    </header>
+
+    <!-- Scatter Plot -->
+    <div class="section">
+      <h2>FG% vs TB% – Interactive Scatter Plot</h2>
+      <div id="scatter-plot"></div>
+      <p><em>Hover for stats • Click legend to filter • Double-click to reset</em></p>
+    </div>
+
+    <!-- Quint Stat Card -->
+    <div class="section">
+      <h2>Quint Johnson – #1 Kicker in America (2026)</h2>
+      <div class="stat-card">
+        <div class="card-title">Newnan High School (GA)</div>
+        <div><strong>FG%</strong>: 90.0% (9/10) <span class="badge">Elite</span></div>
+        <div><strong>PAT%</strong>: 97.5% (39/40)</div>
+        <div><strong>TB%</strong>: 94.2% (49/52)</div>
+        <div><strong>KO Avg</strong>: 69.54 yds</div>
+        <div><strong>Long FG</strong>: 45 yds</div>
+        <div><strong>Points</strong>: 66</div>
+        <div><strong>Composite</strong>: <strong>95.35%</strong> → <span class="badge">#1 in Nation</span></div>
+        <div><strong>MaxPreps</strong>: <a href="https://www.maxpreps.com/ga/newnan/newnan-cougars/football/players/quint-johnson" target="_blank">View Profile</a></div>
+      </div>
+    </div>
+
+    <!-- Full Table -->
+    <div class="section">
+      <h2>Top 20 Kickers – Full Stats (Sortable)</h2>
+      <table id="kickers-table">
+        <thead>
+          <tr>
+            <th data-sort="rank">Rank</th>
+            <th data-sort="name">Name</th>
+            <th data-sort="school">School</th>
+            <th data-sort="state">State</th>
+            <th data-sort="fg">FG%</th>
+            <th data-sort="pat">PAT%</th>
+            <th data-sort="tb">TB%</th>
+            <th data-sort="composite">Composite</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="quint"><td>1</td><td>Quint Johnson</td><td>Newnan High</td><td>GA</td><td>90.0</td><td>97.5</td><td>94.2</td><td>95.35</td><td>#1 – 69.5 yd KO, D1 sleeper</td></tr>
+          <tr><td>2</td><td>Harran Zureikat</td><td>Fox Chapel</td><td>PA</td><td>80.0</td><td>97.8</td><td>94.5</td><td>90.70</td><td>Georgia commit</td></tr>
+          <tr><td>3</td><td>Stephen Gonzales</td><td>Cardinal Gibbons</td><td>NC</td><td>81.8</td><td>94.6</td><td>92.0</td><td>89.60​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​
